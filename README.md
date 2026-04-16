@@ -123,3 +123,19 @@ The project produces:
 - Use machine learning to predict future spending
 - Add user authentication and multi-user support
 
+ 👤 Author
+
+Tanishq Jakate
+
+🔗 LinkedIn Profile-(www.linkedin.com/in/tanishq-jakate-93617a402)  
+💻 GitHub Profile- [tanishqcodes10]()
+
+
+
+ ⭐ Show Your Support
+
+If you found this project helpful, please give it a **⭐ star on GitHub**.  
+It helps other students discover this project too!
+
+
+
