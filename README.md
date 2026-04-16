@@ -115,7 +115,7 @@ The project produces:
 
 ```
 
-## Future Improvements
+  Future Improvements
 
 - Connect to real transaction sources (e.g., bank CSV exports)
 - Build full Streamlit dashboard with filters
@@ -136,6 +136,7 @@ Tanishq Jakate
 
 If you found this project helpful, please give it a **⭐ star on GitHub**.  
 It helps other students discover this project too!
+
 
 
 
